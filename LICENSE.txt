@@ -1,0 +1,57 @@
+VTuber Motion Hybrid — Unmodified Model License 1.0
+
+Copyright © 2026 ydjdydjfbfuduxbxiehsjd-source
+All rights reserved except as expressly granted below.
+
+1. Scope
+
+This license covers the trained model weights in motion-hybrid-v1.local
+(the Model), including both networks. The official v1.0.0 file has SHA-256
+490f94fd2fe15088833a518f61e288f5f9205ca79dc767448994a877d5af6f5a.
+This license grants rights only to the extent held by the licensor.
+It does not relicense third-party works or independently licensed software.
+
+2. Permission
+
+Subject to these conditions, you may worldwide and free of charge use,
+copy, load and run the unchanged Model for inference, for personal or
+commercial purposes. You may integrate it into applications, including
+paid products and hosted services, and use it in monetized streams.
+You may distribute exact copies separately or bundled with software if
+every recipient receives this complete license and copyright notice.
+You may also reproduce the accompanying documentation with that notice.
+Recipients receive the same permission directly under this license.
+
+3. No modifications
+
+You may not modify either network or its weights, even privately.
+This includes fine-tuning, retraining from these weights, pruning,
+quantizing, merging, changing the architecture of the supplied Model,
+converting it to another model format, or creating or distributing
+modified or derivative versions. You may not distribute extracted
+parts, remove notices, or claim authorship of the Model. Other uses
+require prior written permission from the licensor.
+
+Lossless packaging is allowed if the original file can be recovered
+byte for byte. Ordinary loading, transient runtime representations and
+numerical operations needed for inference are allowed. You may write
+your own runtime, configure external filters and process inputs and
+outputs. These permissions do not authorize a modified model artifact.
+
+4. Outputs and exceptions
+
+This license places no restrictions on resulting motion coordinates,
+videos, streams or other outputs that do not contain the Model.
+On-screen credit is not required. No trademark rights or endorsement
+are granted. Nothing in this license limits rights that cannot be
+excluded under applicable law.
+
+5. Termination and warranty
+
+Permission ends automatically upon breach. If it ends, stop using and
+distributing the Model. To the fullest extent allowed by applicable law,
+the Model is provided as is, without warranties of any kind, and the
+licensor is not liable for damages arising from its use.
+
+Project and permission requests
+https://github.com/ydjdydjfbfuduxbxiehsjd-source/vtuber-motion-hybrid
